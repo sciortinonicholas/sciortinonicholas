@@ -18,13 +18,70 @@ Software Development · Linux Infrastructure · Cybersecurity · AI Automation �
 
 <br>
 
+<table width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <h3>🧩 Build</h3>
+      <p>Web platforms, business tools, CMS, e-commerce and custom digital solutions.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🛡️ Secure</h3>
+      <p>Linux infrastructure, server maintenance, monitoring, DNS, email security and performance.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🤖 Automate</h3>
+      <p>AI-assisted workflows, productivity automation, technical support and business process optimization.</p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
 ## 🚀 Professional Profile
 
-IT Consultant and Web Developer focused on building, maintaining and improving digital platforms, business software and IT infrastructures.
+<table width="100%">
+  <tr>
+    <td width="60%">
+      <p>
+        I work at the intersection of <strong>software development</strong>, <strong>IT consulting</strong>, <strong>Linux infrastructure</strong> and <strong>digital transformation</strong>.
+      </p>
+      <p>
+        My professional background combines hands-on web development, server management, cybersecurity-oriented maintenance, AI-based automation, technical training and business support.
+      </p>
+      <p>
+        I help companies, organizations and training institutions turn technical needs into practical, secure and maintainable digital solutions.
+      </p>
+    </td>
+    <td width="40%" align="center">
+      <h3>🧠 Code</h3>
+      <h3>🖥️ Infrastructure</h3>
+      <h3>🛡️ Security</h3>
+      <h3>🤖 Automation</h3>
+      <h3>🎓 Training</h3>
+    </td>
+  </tr>
+</table>
 
-My work combines software development, web engineering, Linux server management, IT security, AI-based automation, technical consulting and training.
+<table width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <h3>🧩 Technical</h3>
+      <p>Web platforms, CMS, e-commerce, custom solutions, Linux servers and IT systems.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>💼 Business</h3>
+      <p>Consulting, workflow improvement, digital tools, ERP/CRM support and process optimization.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🚀 Innovation</h3>
+      <p>AI automation, technical research, training, startup support and digital transformation.</p>
+    </td>
+  </tr>
+</table>
 
-I focus on practical, secure and maintainable solutions that help businesses and organizations improve their workflows, online presence and digital operations.
+<p>
+  I like building technology that is not only functional, but also useful in real working environments: systems that are easier to manage, safer to maintain and clearer for the people who use them every day.
+</p>
 
 <br>
 
@@ -56,7 +113,7 @@ The project focused on the creation of an ICT-based industrial incubator prototy
 <table width="100%">
   <tr>
     <td width="30%">🌐 <strong>Web Development</strong></td>
-    <td width="70%">Websites, custom web platforms, WordPress, WooCommerce, e-commerce and business websites.</td>
+    <td width="70%">Websites, custom web platforms, WordPress, WooCommerce, CMS-based solutions, e-commerce and business websites.</td>
   </tr>
   <tr>
     <td width="30%">🖥️ <strong>IT Infrastructure</strong></td>
@@ -86,9 +143,64 @@ The project focused on the creation of an ICT-based industrial incubator prototy
 
 ### 💻 Programming & Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,js,ts,react,nodejs,laravel,c,html,css" alt="PHP, JavaScript, TypeScript, React, Node.js, Laravel, C, HTML and CSS" />
-</p>
+<table width="100%">
+  <tr>
+    <td align="center" width="11%">
+      <a href="https://www.php.net/">
+        <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" />
+      </a>
+      <br><strong>PHP</strong>
+    </td>
+    <td align="center" width="11%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+        <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
+      </a>
+      <br><strong>JavaScript</strong>
+    </td>
+    <td align="center" width="11%">
+      <a href="https://www.typescriptlang.org/">
+        <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
+      </a>
+      <br><strong>TypeScript</strong>
+    </td>
+    <td align="center" width="11%">
+      <a href="https://react.dev/">
+        <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
+      </a>
+      <br><strong>React</strong>
+    </td>
+    <td align="center" width="11%">
+      <a href="https://nodejs.org/">
+        <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
+      </a>
+      <br><strong>Node.js</strong>
+    </td>
+    <td align="center" width="11%">
+      <a href="https://laravel.com/">
+        <img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" />
+      </a>
+      <br><strong>Laravel</strong>
+    </td>
+    <td align="center" width="11%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" />
+      </a>
+      <br><strong>HTML5</strong>
+    </td>
+    <td align="center" width="11%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" />
+      </a>
+      <br><strong>CSS3</strong>
+    </td>
+    <td align="center" width="11%">
+      <a href="https://www.gnu.org/software/bash/">
+        <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" />
+      </a>
+      <br><strong>Bash</strong>
+    </td>
+  </tr>
+</table>
 
 <table width="100%">
   <tr>
@@ -96,28 +208,16 @@ The project focused on the creation of an ICT-based industrial incubator prototy
     <td width="75%">Web applications, WordPress customization, backend logic and CMS-based development.</td>
   </tr>
   <tr>
-    <td width="25%"><strong>JavaScript</strong></td>
-    <td width="75%">Frontend development, dynamic interfaces, scripting and web interactions.</td>
+    <td width="25%"><strong>JavaScript / TypeScript</strong></td>
+    <td width="75%">Frontend development, dynamic interfaces, scripting and modern web projects.</td>
   </tr>
   <tr>
-    <td width="25%"><strong>TypeScript</strong></td>
-    <td width="75%">Typed JavaScript development for modern and maintainable web projects.</td>
-  </tr>
-  <tr>
-    <td width="25%"><strong>React</strong></td>
-    <td width="75%">Component-based frontend development and interactive user interfaces.</td>
-  </tr>
-  <tr>
-    <td width="25%"><strong>Node.js</strong></td>
-    <td width="75%">JavaScript runtime for backend services, tooling and workflow automation.</td>
+    <td width="25%"><strong>React / Node.js</strong></td>
+    <td width="75%">Component-based interfaces, JavaScript tooling, backend services and workflow automation.</td>
   </tr>
   <tr>
     <td width="25%"><strong>Laravel</strong></td>
-    <td width="75%">PHP framework for structured, scalable and maintainable web development.</td>
-  </tr>
-  <tr>
-    <td width="25%"><strong>C</strong></td>
-    <td width="75%">Programming fundamentals and technical background.</td>
+    <td width="75%">Structured, scalable and maintainable PHP web development.</td>
   </tr>
   <tr>
     <td width="25%"><strong>HTML5 / CSS3</strong></td>
@@ -135,13 +235,48 @@ The project focused on the creation of an ICT-based industrial incubator prototy
 
 <br>
 
-### 🌐 CMS, Web Platforms & E-commerce
+### 🌐 CMS, Web Platforms & Headless CMS
 
-<p>
-  <img src="https://skillicons.dev/icons?i=wordpress,bootstrap" alt="WordPress and Bootstrap" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
-  <img src="https://img.shields.io/badge/Joomla-5091CD?style=for-the-badge&logo=joomla&logoColor=white" alt="Joomla" />
-</p>
+<table width="100%">
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://wordpress.org/">
+        <img src="https://cdn.simpleicons.org/wordpress/21759B" width="50" height="50" alt="WordPress" />
+      </a>
+      <br><strong>WordPress</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://woocommerce.com/">
+        <img src="https://cdn.simpleicons.org/woocommerce/96588A" width="50" height="50" alt="WooCommerce" />
+      </a>
+      <br><strong>WooCommerce</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://strapi.io/">
+        <img src="https://cdn.simpleicons.org/strapi/4945FF" width="50" height="50" alt="Strapi" />
+      </a>
+      <br><strong>Strapi</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://www.contentful.com/">
+        <img src="https://cdn.simpleicons.org/contentful/2478CC" width="50" height="50" alt="Contentful" />
+      </a>
+      <br><strong>Contentful</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://www.sanity.io/">
+        <img src="https://cdn.simpleicons.org/sanity/F03E2F" width="50" height="50" alt="Sanity" />
+      </a>
+      <br><strong>Sanity</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://directus.io/">
+        <img src="https://cdn.simpleicons.org/directus/263238" width="50" height="50" alt="Directus" />
+      </a>
+      <br><strong>Directus</strong>
+    </td>
+  </tr>
+</table>
 
 <table width="100%">
   <tr>
@@ -153,12 +288,8 @@ The project focused on the creation of an ICT-based industrial incubator prototy
     <td width="75%">E-commerce development, management, optimization and technical support.</td>
   </tr>
   <tr>
-    <td width="25%"><strong>Joomla</strong></td>
-    <td width="75%">CMS management, maintenance and website support.</td>
-  </tr>
-  <tr>
-    <td width="25%"><strong>Bootstrap</strong></td>
-    <td width="75%">Responsive layouts, interface components and fast frontend prototyping.</td>
+    <td width="25%"><strong>Headless CMS</strong></td>
+    <td width="75%">Modern CMS ecosystems such as Strapi, Contentful, Sanity and Directus for API-first content management and frontend flexibility.</td>
   </tr>
   <tr>
     <td width="25%"><strong>SEO</strong></td>
@@ -174,16 +305,58 @@ The project focused on the creation of an ICT-based industrial incubator prototy
 
 ### 🖥️ Systems, Servers & Infrastructure
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,apache,bash" alt="Linux, Ubuntu, Nginx, Apache and Bash" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/AlmaLinux-000000?style=for-the-badge&logo=almalinux&logoColor=white" alt="AlmaLinux" />
-  <img src="https://img.shields.io/badge/Plesk-52BBE6?style=for-the-badge&logo=plesk&logoColor=white" alt="Plesk" />
-  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
-  <img src="https://img.shields.io/badge/ISPConfig-4B5563?style=for-the-badge" alt="ISPConfig" />
-</p>
+<table width="100%">
+  <tr>
+    <td align="center" width="12%">
+      <a href="https://www.linux.org/">
+        <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
+      </a>
+      <br><strong>Linux</strong>
+    </td>
+    <td align="center" width="12%">
+      <a href="https://ubuntu.com/">
+        <img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu" />
+      </a>
+      <br><strong>Ubuntu</strong>
+    </td>
+    <td align="center" width="12%">
+      <a href="https://nginx.org/">
+        <img src="https://skillicons.dev/icons?i=nginx" width="48" height="48" alt="Nginx" />
+      </a>
+      <br><strong>Nginx</strong>
+    </td>
+    <td align="center" width="12%">
+      <a href="https://httpd.apache.org/">
+        <img src="https://cdn.simpleicons.org/apache/D22128" width="48" height="48" alt="Apache" />
+      </a>
+      <br><strong>Apache</strong>
+    </td>
+    <td align="center" width="12%">
+      <a href="https://www.gnu.org/software/bash/">
+        <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" />
+      </a>
+      <br><strong>Bash</strong>
+    </td>
+    <td align="center" width="12%">
+      <a href="https://almalinux.org/">
+        <img src="https://img.shields.io/badge/AlmaLinux-000000?style=for-the-badge&logo=almalinux&logoColor=white" alt="AlmaLinux" />
+      </a>
+      <br><strong>AlmaLinux</strong>
+    </td>
+    <td align="center" width="12%">
+      <a href="https://www.plesk.com/">
+        <img src="https://img.shields.io/badge/Plesk-52BBE6?style=for-the-badge&logo=plesk&logoColor=white" alt="Plesk" />
+      </a>
+      <br><strong>Plesk</strong>
+    </td>
+    <td align="center" width="12%">
+      <a href="https://cpanel.net/">
+        <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
+      </a>
+      <br><strong>cPanel</strong>
+    </td>
+  </tr>
+</table>
 
 <table width="100%">
   <tr>
@@ -199,24 +372,12 @@ The project focused on the creation of an ICT-based industrial incubator prototy
     <td width="75%">RHEL-compatible server environments, hosting infrastructure and production-oriented Linux systems.</td>
   </tr>
   <tr>
-    <td width="25%"><strong>Apache</strong></td>
-    <td width="75%">Web server configuration, virtual hosts, maintenance and troubleshooting.</td>
+    <td width="25%"><strong>Apache / Nginx</strong></td>
+    <td width="75%">Web server configuration, virtual hosts, reverse proxy setups, maintenance and troubleshooting.</td>
   </tr>
   <tr>
-    <td width="25%"><strong>Nginx</strong></td>
-    <td width="75%">Web server configuration, reverse proxy setups and performance-oriented environments.</td>
-  </tr>
-  <tr>
-    <td width="25%"><strong>Plesk</strong></td>
+    <td width="25%"><strong>Plesk / cPanel</strong></td>
     <td width="75%">Hosting panel management, websites, domains, databases, SSL certificates and email services.</td>
-  </tr>
-  <tr>
-    <td width="25%"><strong>cPanel</strong></td>
-    <td width="75%">Hosting and account management for websites, domains and email services.</td>
-  </tr>
-  <tr>
-    <td width="25%"><strong>ISPConfig</strong></td>
-    <td width="75%">Server and hosting management for multi-site environments.</td>
   </tr>
   <tr>
     <td width="25%"><strong>DNS</strong></td>
@@ -236,14 +397,46 @@ The project focused on the creation of an ICT-based industrial incubator prototy
 
 ### 🔐 Security, Business Tools & Digital Operations
 
-<p>
-  <img src="https://img.shields.io/badge/Cybersecurity-111111?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity" />
-  <img src="https://img.shields.io/badge/AI%20Automation-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI Automation" />
-  <img src="https://img.shields.io/badge/SEO-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="SEO" />
-  <img src="https://img.shields.io/badge/Digital%20Marketing-FF5722?style=for-the-badge&logo=meta&logoColor=white" alt="Digital Marketing" />
-  <img src="https://img.shields.io/badge/ERP%20%26%20CRM-0A66C2?style=for-the-badge&logo=salesforce&logoColor=white" alt="ERP and CRM" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+<table width="100%">
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://git-scm.com/">
+        <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
+      </a>
+      <br><strong>Git</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://openai.com/">
+        <img src="https://img.shields.io/badge/AI%20Automation-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI Automation" />
+      </a>
+      <br><strong>AI Automation</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://owasp.org/">
+        <img src="https://img.shields.io/badge/Cybersecurity-111111?style=for-the-badge&logo=owasp&logoColor=white" alt="Cybersecurity" />
+      </a>
+      <br><strong>Security</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://developers.google.com/search/docs">
+        <img src="https://img.shields.io/badge/SEO-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="SEO" />
+      </a>
+      <br><strong>SEO</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://business.facebook.com/">
+        <img src="https://img.shields.io/badge/Digital%20Marketing-FF5722?style=for-the-badge&logo=meta&logoColor=white" alt="Digital Marketing" />
+      </a>
+      <br><strong>Marketing</strong>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://www.salesforce.com/crm/">
+        <img src="https://img.shields.io/badge/ERP%20%26%20CRM-0A66C2?style=for-the-badge&logo=salesforce&logoColor=white" alt="ERP and CRM" />
+      </a>
+      <br><strong>ERP / CRM</strong>
+    </td>
+  </tr>
+</table>
 
 <table width="100%">
   <tr>
