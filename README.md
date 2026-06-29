@@ -43,6 +43,10 @@ I help companies, organizations and training institutions turn technical needs i
   <strong>🎓 Training</strong>
 </p>
 
+<br>
+
+<br>
+
 ### 🧩 Technical
 
 Web platforms, CMS, e-commerce, custom solutions, Linux servers and IT systems.
